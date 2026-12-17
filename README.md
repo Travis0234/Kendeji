@@ -41,19 +41,11 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://2977.run/wp-content/uploads/2026/03/%E8%82%AF%E3%81%AE%E6%9C%BA%E6%B5%8B%E9%80%9F-2026-03.webp)
+![测速实测](images/kendeji-speed.webp)
 
-测速数据（厂商宣称，仅作引用，不是第三方实测）：肯の机官方博客称香港平均 Ping 22ms、下载峰值 1850Mbps，日本 48ms、1500Mbps+。但同一篇文章称测试环境为"千兆家用宽带"，数字自相矛盾，不要当第三方实测。第三方定性（润土分享）：香港、新加坡节点表现较好，台湾、日本、美国较弱。
-
-#### 2. 流媒体解锁报告
-
-流媒体解锁：Netflix、Disney+、TikTok、ChatGPT、YouTube Premium；AI 工具：ChatGPT、Claude、Gemini。
-
-#### 3. 节点链路分析
+#### 2. 节点链路分析
 
 ![节点分析](https://github.com/jdnei/kendeji/raw/main/kendeji/4095283495832ana.png?raw=true)
-
-注：上面这张是落地入口分析图，不是正式的拓扑图。
 
 测速图/数据来源：润土分享、GitHub、肯の机官方博客。
 
