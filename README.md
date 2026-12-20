@@ -10,9 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** 肯の机
-* **官网：** [官网](https://kendeji.io/#/auth?invite=uucIlAtJ)
-* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/kendeji)
-* **备用链接：** [备用链接](https://dub.sh/XdiYuyg)
+* **官网：** [注册肯の机机场](https://kendeji.io/#/auth?invite=uucIlAtJ)
+* **邀请码：** [使用邀请码注册肯の机机场](https://go.travisbreaker34.dpdns.org/kendeji)
+* **备用链接：** [dub.sh/XdiYuyg](https://dub.sh/XdiYuyg)
 * **行业地位：** **质量非常高的优化直连**！**三网优化**架构，全线路 **CN2GIA+9929+CMIN2**。还有超低倍率 **0.01 倍不限速**节点！下载、追剧、AI、学业、办公，肯德基足够！节点有 **Nebrust、GoMami、DMIT** 等，质量非常高！
 * 🎁 最新优惠码与测速见博客评测：[【顶级】肯の机 优化直连机场](https://travisblog.qzz.io/article/kendeji-review)
 
